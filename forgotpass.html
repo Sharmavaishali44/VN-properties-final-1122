@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reset Password | VN Properties</title>
+  <link rel="stylesheet" href="/login.css">
+</head>
+
+<body class="body1">
+  <div class="form">
+    <h2>Reset Password</h2>
+    <form action="/login.html">
+      <input type="text" placeholder="Username" required><br>
+      <input type="tel" placeholder="Mobile No." required><br>
+      <input type="email" placeholder="Email" id="">
+      <input type="password" placeholder="New Password" required><br>
+      <input type="password" placeholder="Confirm Password"><br>
+      <button type="submit" onclick="alertFunction()">Reset</button>
+    </form>
+  </div>
+  <div class="footer">© VN Properties</div>
+  <script>
+    function alertFunction() {
+      alert("Password reset successfully!");
+    }
+  </script>
+</body>
+
+</html>

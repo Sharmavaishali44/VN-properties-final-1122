@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Property | VN Properties</title>
+  <link rel="stylesheet" href="/login.css">
+</head>
+
+<body class="body2">
+  <div class="navbar">
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="buy.html">Dashboard</a>
+  </div>
+
+  <div class="hero">
+    <h1>Want to sell your property?</h1>
+    <h2>List it with us today!</h2>
+  </div>
+
+  <div class="hero2">
+    <div class="form2">
+      <h2>Enter details</h2>
+      <form action="/dashboard.html">
+        <h3>Personal Details</h3>
+        <input type="text" placeholder="Owner's Name" required>
+        <input type="tel" placeholder="Contact Number" maxlength="10" minlength="10" pattern="[0-9]{10}"
+          inputmode="numeric" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Aadhar No." minlength="12" maxlength="12" min="100000000000">
+        <h3>Property Details</h3>
+        <select id="type" name="type">
+          <option value="" disabled selected>Type</option>
+          <option>Flat</option>
+          <option>Appartment</option>
+          <option>Residential House</option>
+          <option>Villa</option>
+          <option>Commercial Shop</option>
+          <option>Warehouse</option>
+          <option>Industrial Land</option>
+          <option>Agricultural Land</option>
+          <option>Farm House</option>
+        </select><br>
+        <input type="text" placeholder="Location" required>
+        <input type="number" placeholder="No. of Bedrooms" min="1" required>
+        <input type="number" placeholder="No. of Bathrooms" min="1" required>
+        <input type="number" placeholder="No. of Balconies" min="0" required>
+        <input type="number" placeholder="No. of Floors" min="0" required>
+        <input type="number" placeholder="Area (in sq.ft)" min="0" required>
+        <input type="number" placeholder="Price Expected (in K)" min="100 " required>
+        <br><br><label for="">Upload Images</label><br>
+        <input type="file" accept="images" placeholder="Upload Images" multiple required>
+        <button type="submit" onclick="alertmsg()">Submit</button>
+        <p><b>NOTE:</b> All the above informations should be correct.</p>
+        <p>After submittion of the above details, our inspector will visit your place for further confirmations and
+          verifications.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="flex">
+    <h1>Sell smarter, faster, and hassle-free</h1>
+  </div>
+  <div class="footer">© VN Properties</div>
+  <script>
+    function alertmsg() {
+      alert("Your details have been submitted successfully! Our team will contact you soon.");
+    }
+  </script>
+</body>
+
+</html>

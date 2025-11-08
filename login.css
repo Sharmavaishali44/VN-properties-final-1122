@@ -1,0 +1,423 @@
+/* Universal */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+}
+
+h1 {
+  font-size: 3vw;
+}
+
+h2 {
+  font-size: 2vw;
+}
+
+h3 {
+  font-size: 1.6vw;
+  margin: 1vw 0;
+}
+
+h4 {
+  font-size: 1.4vw;
+}
+
+p {
+  font-size: 1.2vw;
+}
+
+label {
+  font-size: 1.1vw;
+}
+
+/* background */
+.body1 {
+  height: 100vh;
+  justify-items: center;
+  align-content: center;
+  background: url('/images/home-background-7b2dfoqu6cgnl7r1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.body2 {
+  position: relative;
+  min-height: 100vh;
+}
+
+.body2::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('/images/back2.jpg') no-repeat center/cover;
+  filter: blur(0.1vw);
+  z-index: -1;
+  transform: scale(1.05);
+}
+
+
+.body3 {
+  background: url('/images/5630939.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  padding: 0 10vw;
+}
+
+.body4 {
+  background: url('/images/rm314-adj-10.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: black;
+  padding: 0 10vw;
+}
+
+/* forms=login,resetpassword,forgotusername,signup */
+.form {
+  background: rgba(255, 255, 255, 0.2);
+  width: 30%;
+  padding: 1.5vw;
+  border-radius: 1.2vw;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.form img {
+  width: 13%;
+}
+
+.form h2 {
+  margin: 1.5vw;
+  color: #fff;
+}
+
+.form form input {
+  width: 75%;
+  padding: 1vw;
+  margin: 0.7vw 0;
+  border: none;
+  border-radius: 0.5vw;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  font-size: 1vw;
+}
+
+.form form input::placeholder {
+  color: #555;
+}
+
+.form form button {
+  width: 50%;
+  padding: 0.8vw;
+  margin: 1vw;
+  border: none;
+  border-radius: 8px;
+  background: #9b59b6;
+  color: black;
+  font-size: 1.1vw;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form form button:hover {
+  background: #8e44ad;
+  color: black;
+}
+
+.form a {
+  color: #f0c;
+  text-decoration: none;
+  font-size: 1.2vw;
+}
+
+.form a:hover {
+  text-decoration: underline;
+}
+
+.forgot {
+  display: flex;
+  justify-content: space-around;
+}
+
+/*  */
+
+.form2 {
+  background: rgba(255, 255, 255, 0.2);
+  width: 35%;
+  padding: 1.5vw;
+  border-radius: 1.2vw;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  margin: 2vw;
+}
+
+.form2 h1 {
+  margin: 1vw;
+  color: black;
+}
+
+.form2 p {
+  margin: 1vw;
+  color: black;
+}
+
+.form2 form input,
+.form2 form select {
+  width: 65%;
+  padding: 1vw;
+  margin: 0.7vw;
+  border: none;
+  border-radius: 0.5vw;
+  background: rgba(223, 240, 245, 0.7);
+  color: black;
+  font-size: 1vw;
+}
+
+.form2 form select {
+  width: 70%;
+}
+
+.form2 form input::placeholder {
+  color: #271f1f;
+}
+
+.form2 form button {
+  width: 50%;
+  padding: 0.8vw;
+  margin: 1vw;
+  border: none;
+  border-radius: 8px;
+  background: #074339;
+  color: rgb(255, 255, 255);
+  font-size: 1.1vw;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form2 form button:hover {
+  background: #0a6051;
+  color: rgb(255, 255, 255);
+}
+
+/* horizontal form = buy */
+.hform {
+  max-width: 100%;
+  padding: 1.5vw;
+  background: rgb(192, 181, 161);
+  border: none;
+  border-radius: 1vw;
+  margin: 2vw;
+}
+
+.hform form {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.hform form input {
+  width: 14%;
+  padding: 1vw;
+  margin: 0.7vw 0;
+  border: none;
+  border-radius: 0.5vw;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  font-size: 1vw;
+}
+
+.hform form button {
+  width: 14%;
+  padding: 1vw;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  font-size: 1.1vw;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hform form button:hover {
+  background: rgba(170, 170, 170, 0.7);
+  color: black;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.contactForm input,
+.contactForm textarea,
+.contactForm select,
+.contactForm button {
+  min-height: fit-content;
+  padding: 1vw;
+  border: none;
+  border-radius: 0.5vw;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+}
+
+.contactForm textarea {
+  max-width: 96.8%;
+  min-width: 96.8%;
+}
+
+.contactForm button {
+  width: 30%;
+  align-self: center;
+}
+
+/* Navbar */
+.navbar {
+  color: black;
+  text-align: center;
+  font-size: 1.3vw;
+  padding: 1vw;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  margin: 0 2vw;
+
+}
+
+.wnavbar {
+  color: white;
+  text-align: center;
+  font-size: 1.3vw;
+  padding: 1vw;
+}
+
+.wnavbar a {
+  text-decoration: none;
+  color: white;
+  margin: 0 2vw;
+
+}
+
+/* Heros */
+.hero {
+  text-align: center;
+  align-content: center;
+  height: 92.5vh;
+  justify-items: center;
+}
+
+.hero2 {
+  text-align: center;
+  align-content: center;
+  justify-items: center;
+  min-height: 80vh;
+}
+
+.hero3 {
+  min-height: 80vh;
+}
+
+/*  */
+.actions {
+  display: flex;
+  padding: 2vw;
+  justify-content: space-around;
+}
+
+.actions div {
+  width: 25%;
+  text-align: center;
+  background: rgba(61, 32, 32, 0.7);
+  padding: 1vw;
+  border: none;
+  border-radius: 1.5vw;
+}
+
+.actions div h2 {
+  color: white;
+}
+
+.actions div a img {
+  width: 80%;
+  margin: 0.7vw 0;
+  border: solid 0.4vw white;
+}
+
+.actions div p {
+  font-size: 1.2vw;
+  color: white;
+}
+
+/*  */
+.flex {
+  padding: 5vw;
+  text-align: center;
+  color: rgb(4, 55, 4);
+}
+
+.flex h1 {
+  text-shadow: black 0.2vw 0.1vw 0.2vw;
+  color: white;
+}
+
+/*  */
+.list {
+  display: flex;
+  padding: 1vw;
+  color: #074339;
+  background: #aba87ee9;
+  margin: 2vw;
+  border: none;
+  border-radius: 2vw;
+  text-align: left;
+  width: 93%;
+}
+
+.list img {
+  width: 15vw;
+  border: solid 0.2vw #074339;
+  border-radius: 1vw;
+  margin-right: 2vw;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 24px
+}
+
+.cardin {
+  justify-content: space-around;
+}
+
+.footer {
+  margin-top: 10px;
+  padding: 20px 0;
+  text-align: center
+}
+
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 1.5vw;
+  justify-self: center;
+  width: 80%;
+}
+
+.scard {
+  width: 60%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 1vw;
+  justify-self: center;
+  text-align: center;
+}
